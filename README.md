@@ -3,6 +3,8 @@
 Mesa de Educadores e Investigadores de las Artes Visuales de Fusagasugá.
 Memoria del encuentro «Barro, Hilo y Luz» y de la muestra en VIOS.
 
+**Página publicada:** https://meiav-web.vercel.app (se actualiza sola con cada cambio en `main`).
+
 Proyecto ganador del Portafolio Municipal de Estímulos PME 2026 II · Secretaría de Cultura de Fusagasugá.
 
 ## Qué hay aquí

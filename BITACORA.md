@@ -12,7 +12,9 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 - Muestra y socialización: jueves 10 de diciembre, 3:00 p. m., en VIOS · Piedra Grande.
 - Galería con 58 fotos. Incluye fotos con niños (confirmado por Úrsula). Fuera la 09 y la 54, del montaje de una exposición que no salió de los laboratorios.
 - Logo de CAMPUS con la palabra reconstruida. Pendiente cambiarlo por el original de la fundación.
-- Preparación para publicar: repositorio en GitHub y configuración para Vercel.
+- Repositorio privado en GitHub, con invitación a alex14bernal.
+- Página publicada en https://meiav-web.vercel.app. Úrsula indicó que los logos de Alcaldía, Secretaría de Cultura y PME ya están listos.
+- Cada cambio que se suba a la rama `main` se publica solo.
 
 ## Pendiente
 
