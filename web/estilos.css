@@ -1,0 +1,73 @@
+:root{
+  --cobalto:#5B73F2; --magenta:#F764BD; --sol:#FDE059; --barro:#C8553D;
+  --tinta:#1E1E24; --suave:#F4F5FE; --blanco:#FFFFFF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:500 17px/1.65 Montserrat,system-ui,sans-serif;color:var(--tinta);background:var(--blanco)}
+h1,h2,h3{font-family:"Barlow Semi Condensed",system-ui,sans-serif;text-transform:uppercase;line-height:1.05}
+h1{font-size:clamp(3rem,10vw,6.5rem);font-weight:800}
+h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;margin-bottom:20px}
+h3{font-size:1.7rem;font-weight:700;margin-bottom:6px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.caja{width:min(1080px,100% - 40px);margin-inline:auto}
+section{padding:72px 0;scroll-margin-top:20px}
+.suave{background:var(--suave)}
+.sobre{font-weight:800;color:var(--cobalto);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+
+header .caja{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:18px 0}
+.marca img{display:block;width:200px;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:18px;font-weight:700;font-size:.92rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+
+.portada{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;padding:48px 0 72px}
+.portada > img{width:100%;max-width:380px;justify-self:end}
+.portada p{font-size:1.2rem;max-width:34em;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--cobalto);color:var(--blanco);font-weight:700;text-decoration:none;padding:13px 26px;border-radius:999px;margin:0 8px 8px 0}
+.datos{background:var(--cobalto);color:var(--blanco);font-weight:700;text-align:center;padding:14px 20px}
+.costura{border:0;border-top:4px dashed var(--barro)}
+
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.tarjeta{background:var(--blanco);border:1px solid #E2E4F4;border-top:8px solid var(--cobalto);border-radius:18px;padding:24px}
+.barro{border-top-color:var(--barro)} .hilo{border-top-color:var(--magenta)} .luz{border-top-color:var(--sol)}
+.barro h3{color:var(--barro)} .hilo h3{color:var(--magenta)}
+blockquote{border-left:4px dashed var(--magenta);padding-left:16px;margin:16px 0}
+.nota{font-size:.88rem}
+
+table{width:100%;border-collapse:collapse;background:var(--blanco)}
+td{padding:14px;border-bottom:2px dashed #E2E4F4;vertical-align:top}
+td:first-child{font-weight:800;color:var(--cobalto);width:32%}
+
+details{margin-top:12px}
+summary{cursor:pointer;font-weight:700;color:var(--cobalto)}
+
+.hueco{border:2px dashed var(--cobalto);border-radius:18px;min-height:170px;display:grid;place-items:center;text-align:center;padding:20px;background:var(--blanco);font-weight:700}
+
+footer{background:var(--blanco);padding:48px 0;border-top:4px dashed var(--barro)}
+footer h3{font-size:1.1rem;text-align:center;margin-top:28px}
+.oficiales,.logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:40px}
+.oficiales{margin-bottom:32px}
+.oficiales > img{width:220px;height:auto;margin:16px}
+.alcaldia{display:flex;align-items:center;gap:16px;font:700 1.2rem Merriweather,serif}
+.alcaldia img{height:130px;width:auto}
+.logos{margin-top:14px}
+.logos img{max-width:160px;max-height:90px;width:auto;height:auto}
+.credito{font-weight:800;text-align:center;margin-bottom:28px}
+
+@media (max-width:720px){
+  .portada{grid-template-columns:1fr}
+  .portada > img{order:-1;max-width:180px;justify-self:start}
+  section{padding:52px 0}
+}
+
+.retrato{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:12px;margin-bottom:16px}
+.retrato.ferney{object-position:center 30%}
+#foro .rejilla{grid-template-columns:repeat(auto-fit,minmax(260px,360px));align-items:start}
+.foto{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:16px}
+#encuentro .foto{max-height:420px;object-fit:cover}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.galeria img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:var(--suave);border-radius:8px}
+.muestra{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:center}
+.muestra img{width:100%;max-width:420px;height:auto;border-radius:12px}
