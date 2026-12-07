@@ -71,3 +71,13 @@ footer h3{font-size:1.1rem;text-align:center;margin-top:28px}
 .galeria img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:var(--suave);border-radius:8px}
 .muestra{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:center}
 .muestra img{width:100%;max-width:420px;height:auto;border-radius:12px}
+
+.entrada{max-width:44em;margin-bottom:24px}
+ul{padding-left:20px}
+.tarjeta ul{margin-top:10px}
+.aviso{margin-top:16px}
+.subtitulo{margin-top:36px}
+.municipios{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.municipios li{border:2px dashed var(--barro);border-radius:14px;padding:16px;font:700 1.3rem "Barlow Semi Condensed",system-ui,sans-serif;text-transform:uppercase}
+.municipios .sede{background:var(--cobalto);border:2px solid var(--cobalto);color:var(--blanco)}
+.municipios span{display:block;font:500 .85rem Montserrat,system-ui,sans-serif;text-transform:none}

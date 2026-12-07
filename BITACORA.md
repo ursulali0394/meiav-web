@@ -15,11 +15,14 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 - Repositorio privado en GitHub, con invitación a alex14bernal.
 - Página publicada en https://meiav-web.vercel.app. Úrsula indicó que los logos de Alcaldía, Secretaría de Cultura y PME ya están listos.
 - Cada cambio que se suba a la rama `main` se publica solo.
+- Tres secciones tomadas del primer diseño: Oferta de talleres, Tarjetas didácticas (en construcción) y Territorio Sumapaz. Sin formularios ni contacto por ahora.
 
 ## Pendiente
 
 - Video del encuentro (subirlo a YouTube e insertarlo).
 - Relatoría.
 - Redes sociales o correo de contacto de la Mesa.
+- Confirmar duración, cupos y condiciones de los talleres.
+- Confirmar con sus autores los títulos de ejemplo de las tarjetas didácticas.
 - Logo oficial de CAMPUS.
 - Fotos de la muestra del 10 de diciembre.
