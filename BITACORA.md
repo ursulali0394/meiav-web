@@ -4,6 +4,7 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- Fotos de las siete personas del equipo en sus tarjetas.
 - Video resumen en la portada (copia optimizada a 720p, 36 MB).
 - Comentario del coordinador: el contenido debe ser más general y no centrado en los talleres; estos van en el blog como noticias o eventos.
 - Portada y menú generales: La Mesa, Tarjetas didácticas, Territorio y Blog.
