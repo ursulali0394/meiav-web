@@ -94,7 +94,7 @@ ul{padding-left:20px}
 
 .titulo{display:flex;align-items:center;gap:20px}
 .titulo img{width:clamp(70px,12vw,120px);height:auto}
-.portada > .video{width:100%;aspect-ratio:16/9;min-height:0;justify-self:end;font-size:1.1rem}
+.portada > .video{display:block;width:100%;height:auto;aspect-ratio:16/9;justify-self:end;border-radius:14px;background:var(--suave)}
 @media (max-width:720px){.portada > .video{order:0}}
 
 /* Detalles gráficos: sol, vasija y costura */

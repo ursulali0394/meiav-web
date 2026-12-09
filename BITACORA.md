@@ -4,6 +4,7 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- Video resumen en la portada (copia optimizada a 720p, 36 MB).
 - Comentario del coordinador: el contenido debe ser más general y no centrado en los talleres; estos van en el blog como noticias o eventos.
 - Portada y menú generales: La Mesa, Tarjetas didácticas, Territorio y Blog.
 - Nuevo Blog con tres entradas: Muestra del 10 de diciembre (evento), «Barro, Hilo y Luz: así fue el encuentro» (programa, laboratorios, foro y galería) y Talleres para el aula y la comunidad.
@@ -25,7 +26,6 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## Pendiente
 
-- Video del encuentro (subirlo a YouTube e insertarlo).
 - Relatoría.
 - Redes sociales o correo de contacto de la Mesa.
 - Confirmar duración, cupos y condiciones de los talleres.
