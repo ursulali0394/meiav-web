@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi cuenta · MEIAV</title>
+<meta name="description" content="MEIAV: red de docentes, artistas e investigadores de las artes visuales de Fusagasugá y la provincia del Sumapaz. Quiénes somos, archivo de tarjetas didácticas y blog de noticias y eventos.">
+<link rel="icon" href="assets/meiav_simbolo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700;800&family=Merriweather:wght@700&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+  <div class="caja">
+    <a class="marca" href="index.html"><img src="assets/meiav_simbolo.svg" alt=""><span>MEIAV<small>Educadores e Investigadores de las Artes Visuales · Fusagasugá</small></span></a>
+    <nav aria-label="Secciones">
+      <a href="index.html#talleres">Talleres</a>
+      <a href="index.html#tarjetas">Tarjetas didácticas</a>
+      <a href="index.html#mesa">La Mesa</a>
+      <a href="index.html#unete">Únete</a>
+      <a href="index.html#agenda">Agenda</a>
+      <a href="index.html#repositorio">Repositorio</a>
+      <a href="index.html#convocatorias">Convocatorias</a>
+      <a href="index.html#territorio">Sumapaz</a>
+      <a href="index.html#directorio">Directorio</a>
+      <a href="index.html#blog">Blog</a>
+      <a href="comunidad.html">Comunidad</a>
+      <a class="btn" href="index.html#unete">Únete a la Mesa</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="caja">
+      <p class="sobre">Comunidad</p>
+      <h2>Mi cuenta</h2>
+      <p id="aviso" class="aviso-estado" role="status" hidden></p>
+
+      <div id="entrada" class="rejilla formularios" hidden>
+        <form id="f-ingreso" class="tarjeta">
+          <h3>Ingresar</h3>
+          <label>Correo <input type="email" name="correo" autocomplete="email" required></label>
+          <label>Contraseña <input type="password" name="clave" autocomplete="current-password" required></label>
+          <button type="submit" class="btn">Ingresar</button>
+          <button type="button" id="olvide" class="enlace">Olvidé mi contraseña</button>
+        </form>
+        <form id="f-registro" class="tarjeta hilo">
+          <h3>Crear cuenta</h3>
+          <label>Nombre completo <input name="nombre" autocomplete="name" maxlength="120" required></label>
+          <label>Correo <input type="email" name="correo" autocomplete="email" required></label>
+          <label>Contraseña (mínimo 8 caracteres) <input type="password" name="clave" autocomplete="new-password" minlength="8" required></label>
+          <label class="casilla"><input type="checkbox" name="acepta" required> Soy mayor de edad y autorizo a la MEIAV a tratar mis datos y publicar mi perfil y lo que yo suba (Ley 1581 de 2012). Puedo pedir que lo retiren.</label>
+          <button type="submit" class="btn">Crear cuenta</button>
+        </form>
+      </div>
+
+      <div id="clave" hidden>
+        <form id="f-clave" class="tarjeta">
+          <h3>Nueva contraseña</h3>
+          <label>Contraseña (mínimo 8 caracteres) <input type="password" name="clave" autocomplete="new-password" minlength="8" required></label>
+          <button type="submit" class="btn">Guardar</button>
+        </form>
+      </div>
+
+      <div id="panel" hidden>
+        <p><a id="mi-perfil" href="perfil.html">Ver mi perfil público</a> · <button type="button" id="salir" class="enlace">Cerrar sesión</button></p>
+        <p id="pendiente" class="aviso-estado" hidden>Tu cuenta está pendiente de aprobación por la Mesa. Puedes ir completando tu perfil; cuando la aprueben podrás subir tu portafolio e investigaciones.</p>
+        <form id="f-perfil" class="tarjeta">
+          <h3>Mi perfil</h3>
+          <label>Nombre <input name="nombre" maxlength="120" required></label>
+          <label>Disciplina u oficio <input name="disciplina" maxlength="120"></label>
+          <label>Municipio <input name="municipio" maxlength="80"></label>
+          <label>Descripción <textarea name="bio" rows="5" maxlength="2000"></textarea></label>
+          <label>Sitio o red social <input type="url" name="enlace" placeholder="https://" pattern="https://.*"></label>
+          <label>Foto de perfil (JPG, PNG o WEBP, hasta 5 MB) <input type="file" name="foto" accept="image/jpeg,image/png,image/webp"></label>
+          <button type="submit" class="btn">Guardar perfil</button>
+        </form>
+
+        <div id="aportes" hidden>
+          <h3 class="subtitulo">Mi portafolio</h3>
+          <form id="f-obra" class="tarjeta hilo">
+            <label>Título <input name="titulo" maxlength="160" required></label>
+            <label>Descripción <textarea name="descripcion" rows="3" maxlength="1000"></textarea></label>
+            <label>Imagen (JPG, PNG o WEBP, hasta 5 MB) <input type="file" name="archivo" accept="image/jpeg,image/png,image/webp" required></label>
+            <label class="casilla"><input type="checkbox" required> La obra es mía y tengo autorización de las personas que aparecen (de sus acudientes si son menores).</label>
+            <button type="submit" class="btn">Subir obra</button>
+          </form>
+          <div id="mis-obras" class="rejilla"></div>
+
+          <h3 class="subtitulo">Mis investigaciones</h3>
+          <form id="f-investigacion" class="tarjeta barro">
+            <label>Título <input name="titulo" maxlength="200" required></label>
+            <label>Resumen <textarea name="resumen" rows="4" maxlength="3000"></textarea></label>
+            <label>Año <input type="number" name="anio" min="1950" max="2100"></label>
+            <label>PDF (hasta 20 MB) <input type="file" name="archivo" accept="application/pdf"></label>
+            <label>O un enlace <input type="url" name="enlace" placeholder="https://" pattern="https://.*"></label>
+            <button type="submit" class="btn">Publicar investigación</button>
+          </form>
+          <div id="mis-investigaciones" class="rejilla"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="caja">
+    <p class="credito">Proyecto ganador del Portafolio Municipal de Estímulos PME 2026 II · Secretaría de Cultura de Fusagasugá</p>
+    <h3>Financia</h3>
+    <div class="oficiales">
+      <img src="assets/pme_color.webp" alt="PME 2026 II, Portafolio Municipal de Estímulos">
+      <div class="alcaldia"><img src="assets/escudo_color.png" alt="Alcaldía de Fusagasugá"><span>Secretaría de Cultura</span></div>
+    </div>
+    <hr class="costura">
+    <h3>Organiza</h3>
+    <div class="logos"><img src="assets/meiav_color.webp" alt="MEIAV"></div>
+    <h3>Con</h3>
+    <div class="logos"><img src="assets/tierra_logo.png" alt="Tierra Cerámica Ritual"><img src="assets/irisviva_logo.png" alt="Iris Viva"><img src="assets/paola_logo.png" alt="Paola Alape, artista textil"></div>
+    <h3>Apoyan</h3>
+    <div class="logos"><img src="assets/fundacion_educativa_logo.png" alt="Fundación Educativa CAMPUS"><img src="assets/fotocultura_logo.png" alt="FotoCultura"><img src="assets/oka_gotire.png" alt="Oka Götire"><img src="assets/ursula_logo.png" alt="Úrsula"><img src="assets/alex_productor_logo.png" alt="Alex Productor"><img src="assets/vios_logo.png" alt="VIOS"></div>
+  </div>
+</footer>
+
+<script type="module" src="js/cuenta.js"></script>
+</body>
+</html>

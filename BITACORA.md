@@ -4,8 +4,12 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- Secciones y botones del modelo sugerido incorporados con el nombre MEIAV: talleres, solicitud de taller, tarjetas didácticas, lo más reciente, La Mesa, únete, agenda, repositorio, convocatorias, Sumapaz y directorio. Título del modelo en la portada, logo debajo y video en el mismo lugar.
+- Formularios visibles pero desactivados (falta la base de datos). Botones sin destino marcados «pronto».
+- Por confirmar antes de publicar: socialización PME del 22 de diciembre, reglas para publicar tarjetas, licencia CC BY-NC, meta RedArtes y museos de Silvania y Pasca. No se incluyeron teléfono ni correo del modelo.
 - Biografías de todo el equipo, tomadas del chat «Mesa de Educadores».
 - Fotos de las siete personas del equipo en sus tarjetas.
+- Preparadas las cuentas con Supabase: registro, perfil público, portafolio y repositorio de investigaciones (falta crear el proyecto; ver `supabase/LEEME.md`).
 - Video resumen en la portada (copia optimizada a 720p, 36 MB).
 - Comentario del coordinador: el contenido debe ser más general y no centrado en los talleres; estos van en el blog como noticias o eventos.
 - Portada y menú generales: La Mesa, Tarjetas didácticas, Territorio y Blog.
