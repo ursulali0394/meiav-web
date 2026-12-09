@@ -41,12 +41,15 @@
       <p>Somos docentes, artistas e investigadores de las artes visuales. Llevamos talleres de cerámica, fotobordado y fotografía a colegios, docentes y comunidades del Sumapaz, para que lo que se aprende hoy se enseñe mañana.</p>
       <a class="btn" href="#solicitar">Solicita un taller</a>
       <a class="btn linea" href="#unete">Únete a la Mesa</a>
-      <p class="leyenda"><span class="p-barro"><b>Barro</b> · formación</span><span class="p-hilo"><b>Hilo</b> · red y comunidad</span><span class="p-luz"><b>Luz</b> · imagen y memoria</span></p>
     </div>
     <video class="video" controls playsinline preload="none" poster="assets/video_resumen.jpg" src="assets/video_resumen.mp4" aria-label="Video resumen del encuentro Barro, Hilo y Luz"></video>
   </div>
 
-  <p class="datos">Educación artística · Territorio · Saberes compartidos</p>
+  <ul class="datos">
+    <li class="p-barro"><b>Barro</b> formación</li>
+    <li class="p-hilo"><b>Hilo</b> red y comunidad</li>
+    <li class="p-luz"><b>Luz</b> imagen y memoria</li>
+  </ul>
 
   <section id="talleres">
     <div class="caja">
@@ -89,10 +92,11 @@
         <h2>Lleva un taller a tu colegio o comunidad</h2>
         <p>Cuéntanos qué necesitas y la Mesa te conecta con el tallerista indicado.</p>
         <ul><li>Colegios públicos y privados, Normales y universidades</li><li>Juntas de acción comunal, bibliotecas y casas de cultura del Sumapaz</li></ul>
+        <img class="foto llena" src="assets/galeria/06_Fotobordado_DSC05203.jpg" alt="Participantes bordando en el Laboratorio de Fotobordado" loading="lazy">
       </div>
-      <form class="tarjeta ficha">
+      <form class="tarjeta ficha doble">
         <fieldset disabled>
-          <label>Institución u organización <input name="institucion"></label>
+          <label class="entera">Institución u organización <input name="institucion"></label>
           <label>Municipio <select><option>Fusagasugá</option><option>Silvania</option><option>Pasca</option><option>Arbeláez</option><option>Granada</option><option>San Bernardo</option><option>Tibacuy</option><option>Pandi</option><option>Venecia</option><option>Cabrera</option></select></label>
           <label>Taller de interés <select id="taller-interes"><option>Cerámica: barro, agua y memoria</option><option>Fotobordado: memoria y afecto</option><option>Narrativa fotográfica</option></select></label>
           <label>Público <select><option>Docentes</option><option>Estudiantes</option><option>Comunidad</option></select></label>
@@ -147,7 +151,7 @@
       <h2>Jornada Barro, Hilo y Luz · 4 de diciembre</h2>
       <p><span class="mas pronto" aria-disabled="true">Ver los reels en Instagram <small>pronto</small></span></p>
       <div class="rejilla">
-        <article class="tarjeta"><img class="foto portadilla" src="assets/galeria/10_Foro_DSC05296.jpg" alt="" loading="lazy"><h3>Foro «Educación pública y nuevos retos»</h3><p>Docentes, universidades y sector cultural conversamos sobre el lugar de las artes en la escuela pública.</p><p><a class="mas" href="#foro">Ver el foro</a> · <span class="mas pronto" aria-disabled="true">Leer la relatoría <small>pronto</small></span></p></article>
+        <article class="tarjeta"><img class="foto portadilla" src="assets/galeria/10_Foro_DSC05296.jpg" alt="" loading="lazy"><h3>Foro «Educación pública y nuevos retos»</h3><p>Docentes, universidades y sector cultural conversamos sobre el lugar de las artes en la escuela pública.</p><p><a class="mas" href="#foro">Ver el foro</a> <span class="mas pronto" aria-disabled="true">Leer la relatoría <small>pronto</small></span></p></article>
         <article class="tarjeta"><img class="foto portadilla" src="assets/galeria/07_Fotobordado_DSC0659.jpg" alt="" loading="lazy"><h3>Laboratorio de Fotobordado</h3><p>Intervenimos con hilo fotografías con valor sentimental: memoria y afecto para llevar al aula.</p><p><a class="mas" href="#tarjetas">Ver fichas didácticas</a></p></article>
         <article class="tarjeta"><img class="foto portadilla" src="assets/galeria/03_Ceramica_DSC05256.jpg" alt="" loading="lazy"><h3>Laboratorio de Cerámica</h3><p>Mandalas de arcilla, color y el sonido del cuenco: un espacio de reconexión a través del arte.</p><p><a class="mas" href="#tarjetas">Ver fichas didácticas</a></p></article>
       </div>
@@ -188,7 +192,7 @@
         <h2>Teje con nosotros</h2>
         <p>Si eres docente, artista visual o estudiante de Licenciatura o Profesionalización en Artes Visuales, súmate a la Mesa: haz tus prácticas, publica tu investigación y participa en la agenda 2027.</p>
         <p><a class="btn" href="cuenta.html">Crear mi cuenta</a></p>
-        <img class="foto" src="assets/galeria/62_Encuentro_DSC05290.jpg" alt="Participantes del encuentro Barro, Hilo y Luz" loading="lazy">
+        <img class="foto" src="assets/galeria/62_Encuentro_DSC05290.jpg" alt="Participantes del encuentro Barro, Hilo y Luz" data-llena loading="lazy">
       </div>
       <form class="tarjeta ficha">
         <fieldset disabled>
@@ -275,7 +279,7 @@
         <article class="tarjeta persona" data-texto="Alex Bernal Audiovisual, fotografía y sonido"><h3>Alex Bernal</h3><p>Audiovisual, fotografía y sonido</p><p><a class="mas" href="#mesa">Ver perfil</a></p></article>
       </div>
       <p id="directorio-vacio" role="status" hidden>No hay perfiles que coincidan todavía.</p>
-      <p>¿Eres artista visual o tallerista del Sumapaz? <a href="cuenta.html">Crea tu perfil gratis</a>.</p>
+      <p>¿Eres artista visual o tallerista del Sumapaz? <a class="mas" href="cuenta.html">Crea tu perfil gratis</a></p>
     </div>
   </section>
 
@@ -449,13 +453,8 @@
       <div class="alcaldia"><img src="assets/escudo_color.png" alt="Alcaldía de Fusagasugá"><span>Secretaría de Cultura</span></div>
     </div>
     <hr class="costura">
-    <h3>Organiza</h3>
-    <div class="logos"><img src="assets/meiav_color.webp" alt="MEIAV"></div>
-    <h3>Con</h3>
-    <div class="logos"><img src="assets/tierra_logo.png" alt="Tierra Cerámica Ritual"><img src="assets/irisviva_logo.png" alt="Iris Viva"><img src="assets/paola_logo.png" alt="Paola Alape, artista textil"></div>
-    <h3>Apoyan</h3>
-    <div class="logos"><img src="assets/fundacion_educativa_logo.png" alt="Fundación Educativa CAMPUS"><img src="assets/fotocultura_logo.png" alt="FotoCultura"><img src="assets/oka_gotire.png" alt="Oka Götire"><img src="assets/ursula_logo.png" alt="Úrsula"><img src="assets/alex_productor_logo.png" alt="Alex Productor"><img src="assets/vios_logo.png" alt="VIOS"></div>
   </div>
+  <div class="carrusel"><div class="pista"><ul><li><img src="assets/meiav_color.webp" alt="MEIAV"><span>Organiza</span></li><li><img src="assets/tierra_logo.png" alt="Tierra Cerámica Ritual"><span>Con</span></li><li><img src="assets/irisviva_logo.png" alt="Iris Viva"><span>Con</span></li><li><img src="assets/paola_logo.png" alt="Paola Alape, artista textil"><span>Con</span></li><li><img src="assets/fundacion_educativa_logo.png" alt="Fundación Educativa CAMPUS"><span>Apoya</span></li><li><img src="assets/fotocultura_logo.png" alt="FotoCultura"><span>Apoya</span></li><li><img src="assets/oka_gotire.png" alt="Oka Götire"><span>Apoya</span></li><li><img src="assets/ursula_logo.png" alt="Úrsula"><span>Apoya</span></li><li><img src="assets/alex_productor_logo.png" alt="Alex Productor"><span>Apoya</span></li><li><img src="assets/vios_logo.png" alt="VIOS"><span>Apoya</span></li></ul><ul aria-hidden="true"><li><img src="assets/meiav_color.webp" alt=""><span>Organiza</span></li><li><img src="assets/tierra_logo.png" alt=""><span>Con</span></li><li><img src="assets/irisviva_logo.png" alt=""><span>Con</span></li><li><img src="assets/paola_logo.png" alt=""><span>Con</span></li><li><img src="assets/fundacion_educativa_logo.png" alt=""><span>Apoya</span></li><li><img src="assets/fotocultura_logo.png" alt=""><span>Apoya</span></li><li><img src="assets/oka_gotire.png" alt=""><span>Apoya</span></li><li><img src="assets/ursula_logo.png" alt=""><span>Apoya</span></li><li><img src="assets/alex_productor_logo.png" alt=""><span>Apoya</span></li><li><img src="assets/vios_logo.png" alt=""><span>Apoya</span></li></ul></div></div>
 </footer>
 
 <script src="js/portada.js"></script>
