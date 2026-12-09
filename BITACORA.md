@@ -4,6 +4,7 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- Portada: se quitó el logo debajo del título y se agrandó el video.
 - Secciones y botones del modelo sugerido incorporados con el nombre MEIAV: talleres, solicitud de taller, tarjetas didácticas, lo más reciente, La Mesa, únete, agenda, repositorio, convocatorias, Sumapaz y directorio. Título del modelo en la portada, logo debajo y video en el mismo lugar.
 - Formularios visibles pero desactivados (falta la base de datos). Botones sin destino marcados «pronto».
 - Confirmado: la socialización es el 10 de diciembre (se quitó la entrada del 22), las reglas de tarjetas siguen igual, la meta RedArtes sigue en pie y los convenios con los museos de Silvania y Pasca están en gestión.
