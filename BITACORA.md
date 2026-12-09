@@ -2,6 +2,12 @@
 
 Anotar aquí cada cambio, con la fecha más reciente arriba.
 
+## 9 de diciembre de 2026
+
+- Comentario del coordinador: el contenido debe ser más general y no centrado en los talleres; estos van en el blog como noticias o eventos.
+- Portada y menú generales: La Mesa, Tarjetas didácticas, Territorio y Blog.
+- Nuevo Blog con tres entradas: Muestra del 10 de diciembre (evento), «Barro, Hilo y Luz: así fue el encuentro» (programa, laboratorios, foro y galería) y Talleres para el aula y la comunidad.
+
 ## 7 de diciembre de 2026
 
 - Primer borrador de la página a partir del documento de contexto de Alex.

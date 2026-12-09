@@ -81,3 +81,44 @@ ul{padding-left:20px}
 .municipios li{border:2px dashed var(--barro);border-radius:14px;padding:16px;font:700 1.3rem "Barlow Semi Condensed",system-ui,sans-serif;text-transform:uppercase}
 .municipios .sede{background:var(--cobalto);border:2px solid var(--cobalto);color:var(--blanco)}
 .municipios span{display:block;font:500 .85rem Montserrat,system-ui,sans-serif;text-transform:none}
+
+.post{background:var(--blanco);border:1px solid #E2E4F4;border-left:8px solid var(--cobalto);border-radius:18px;padding:28px;margin-top:28px}
+.post h3{font-size:2rem;margin-bottom:12px}
+.fecha{font-size:.88rem;font-weight:700;margin-bottom:6px}
+.etiqueta{display:inline-block;background:var(--sol);color:var(--tinta);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.75rem;padding:3px 12px;border-radius:999px;margin-right:8px}
+.post details{border-top:2px dashed #E2E4F4;margin-top:18px;padding-top:14px}
+.post summary{font-size:1.05rem}
+.post .tarjeta{background:var(--suave)}
+#encuentro .foto{margin-top:12px}
+#laboratorios,#foro,#memoria{margin-top:16px}
+
+.titulo{display:flex;align-items:center;gap:20px}
+.titulo img{width:clamp(70px,12vw,120px);height:auto}
+.portada > .video{width:100%;aspect-ratio:16/9;min-height:0;justify-self:end;font-size:1.1rem}
+@media (max-width:720px){.portada > .video{order:0}}
+
+/* Detalles gráficos: sol, vasija y costura */
+h2::after{content:"";display:block;width:96px;margin-top:12px;border-top:6px dashed var(--magenta);border-radius:3px}
+.portada{position:relative}
+.portada::before{content:"";position:absolute;z-index:0;right:-26px;top:18px;width:150px;height:150px;border-radius:50%;background:var(--sol)}
+.portada > *{position:relative;z-index:1}
+.portada::after{content:"";position:absolute;z-index:0;left:0;bottom:30px;width:120px;border-top:6px dashed var(--magenta);transform:rotate(-4deg)}
+.portada > .video{box-shadow:10px 10px 0 var(--barro)}
+.datos{border-bottom:6px dashed var(--magenta)}
+.btn:nth-of-type(2){background:var(--magenta);color:var(--tinta)}
+.btn{transition:transform .15s}.btn:hover{transform:translateY(-3px)}
+section{position:relative;overflow:hidden}
+#mesa::before,#tarjetas::before,#territorio::before,#blog::before{content:"";position:absolute;top:22px;right:max(20px,calc(50% - 540px));width:130px;height:78px;opacity:.9;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120'><circle cx='120' cy='30' r='24' fill='%23FDE059'/><path d='M40 62h120a60 60 0 0 1-120 0z' fill='%23C8553D'/><path d='M14 56q42-26 86-4t86-6' stroke='%23F764BD' stroke-width='9' stroke-dasharray='20 15' stroke-linecap='round' fill='none'/></svg>") no-repeat center/contain}
+.tarjeta{position:relative;transition:transform .15s,box-shadow .15s}
+.tarjeta:hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--suave)}
+.suave .tarjeta:hover{box-shadow:6px 6px 0 #DADDF8}
+.tarjeta::after{content:"";position:absolute;top:14px;right:16px;width:14px;height:14px;border-radius:50%;background:var(--cobalto);opacity:.25}
+.barro.tarjeta::after{background:var(--barro)}.hilo.tarjeta::after{background:var(--magenta)}.luz.tarjeta::after{background:var(--sol);opacity:.9}
+.post{border-left-style:dashed}
+.post:nth-of-type(2){border-left-color:var(--magenta)}.post:nth-of-type(3){border-left-color:var(--barro)}
+.municipios li{transition:transform .15s}.municipios li:hover{transform:rotate(-2deg)}
+@media (max-width:720px){
+  #mesa::before,#tarjetas::before,#territorio::before,#blog::before{width:84px;height:50px;top:14px}
+  .portada::before{width:90px;height:90px;right:-10px;top:4px}
+  .portada::after{display:none}
+}
