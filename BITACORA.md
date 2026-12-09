@@ -4,6 +4,7 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- Biografías de todo el equipo, tomadas del chat «Mesa de Educadores».
 - Fotos de las siete personas del equipo en sus tarjetas.
 - Video resumen en la portada (copia optimizada a 720p, 36 MB).
 - Comentario del coordinador: el contenido debe ser más general y no centrado en los talleres; estos van en el blog como noticias o eventos.
