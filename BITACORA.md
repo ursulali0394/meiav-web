@@ -4,6 +4,7 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- Rótulo de la portada en una línea, barra de menú crema con sombra y sombra sutil en los botones.
 - Ícono en la tarjeta «Tu propuesta» de talleres, en el espacio de la foto.
 - Título de la portada en cuatro líneas en mayúscula, como un solo bloque, con «Enseñamos» e «Investigamos» más grandes.
 - Indicaciones de Mauricio (audios): las fichas didácticas descargables van primero; para inscribirse hay que subir al menos una ficha (reemplaza «una tarjeta al año»); evalúan miembros de la Mesa con un docente de la UPN; el repositorio empieza con las tesis de la Profesionalización.
