@@ -4,6 +4,8 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- Indicaciones de Mauricio (audios): las fichas didácticas descargables van primero; para inscribirse hay que subir al menos una ficha (reemplaza «una tarjeta al año»); evalúan miembros de la Mesa con un docente de la UPN; el repositorio empieza con las tesis de la Profesionalización.
+- Diseño: textos agrupados y misma separación entre grupos, muestra centrada, Sumapaz en tono claro con los municipios en dos filas de cinco.
 - Ajustes de diseño: encabezado equilibrado; Barro, Hilo y Luz en la barra azul; botones en lugar de enlaces; foto del laboratorio de fotobordado en «Lleva un taller»; espacios y tarjetas parejos; líneas punteadas delgadas y curvas como hilo; PME y Alcaldía fijos y demás logos en movimiento.
 - Portada: se quitó el logo debajo del título y se agrandó el video.
 - Secciones y botones del modelo sugerido incorporados con el nombre MEIAV: talleres, solicitud de taller, tarjetas didácticas, lo más reciente, La Mesa, únete, agenda, repositorio, convocatorias, Sumapaz y directorio. Título del modelo en la portada, logo debajo y video en el mismo lugar.
