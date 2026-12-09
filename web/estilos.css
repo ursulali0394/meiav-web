@@ -310,3 +310,11 @@ h2::after{margin-top:4px}
 .tierra .btn{margin:0}
 .tierra .btn.claro{border-color:var(--tinta)}
 @media (max-width:760px){.tierra .municipios{grid-template-columns:repeat(2,1fr)}}
+
+/* Título en un solo bloque: cada línea ocupa el mismo ancho */
+.lema{container-type:inline-size;max-width:520px;line-height:.98}
+.lema span{display:block;white-space:nowrap}
+.lema .l1{font-size:19.8cqi}
+.lema .l2{font-size:13cqi;letter-spacing:1.19cqi}
+.lema .l3{font-size:16.45cqi}
+.lema .l4{font-size:13cqi;letter-spacing:1.5cqi}

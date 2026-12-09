@@ -4,6 +4,7 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- Título de la portada en cuatro líneas en mayúscula, como un solo bloque, con «Enseñamos» e «Investigamos» más grandes.
 - Indicaciones de Mauricio (audios): las fichas didácticas descargables van primero; para inscribirse hay que subir al menos una ficha (reemplaza «una tarjeta al año»); evalúan miembros de la Mesa con un docente de la UPN; el repositorio empieza con las tesis de la Profesionalización.
 - Diseño: textos agrupados y misma separación entre grupos, muestra centrada, Sumapaz en tono claro con los municipios en dos filas de cinco.
 - Ajustes de diseño: encabezado equilibrado; Barro, Hilo y Luz en la barra azul; botones en lugar de enlaces; foto del laboratorio de fotobordado en «Lleva un taller»; espacios y tarjetas parejos; líneas punteadas delgadas y curvas como hilo; PME y Alcaldía fijos y demás logos en movimiento.
