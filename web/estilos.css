@@ -330,3 +330,7 @@ header{position:relative;z-index:2;background:#FFF6E3;border-bottom:1px solid #F
 .btn.linea,.btn.claro,.tierra .btn.claro{box-shadow:inset 0 0 0 2px var(--tinta),0 3px 8px rgba(30,30,36,.18)}
 .mas.pronto,.tierra .mas.pronto{background:var(--blanco)}
 .tierra .mas.pronto{color:#A33F2A}
+
+/* Sombra suave en los logos (PME y Alcaldía quedan sin efectos, por norma del PME) */
+.marca img,.carrusel img{filter:drop-shadow(0 3px 4px rgba(30,30,36,.25))}
+.carrusel ul{padding-block:6px}
