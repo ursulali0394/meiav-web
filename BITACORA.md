@@ -4,6 +4,7 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- Formularios de solicitud de taller e inscripción listos para guardar en Supabase; proyecto de Supabase creado y conectado en `web/js/config.js`.
 - Sombra suave en el logo de la barra y en los logos en movimiento (PME y Alcaldía sin efectos).
 - Rótulo de la portada en una línea, barra de menú crema con sombra y sombra sutil en los botones.
 - Ícono en la tarjeta «Tu propuesta» de talleres, en el espacio de la foto.

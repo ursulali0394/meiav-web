@@ -129,19 +129,19 @@
         <ul><li>Colegios públicos y privados, Normales y universidades</li><li>Juntas de acción comunal, bibliotecas y casas de cultura del Sumapaz</li></ul>
         <img class="foto llena" src="assets/galeria/06_Fotobordado_DSC05203.jpg" alt="Participantes bordando en el Laboratorio de Fotobordado" loading="lazy">
       </div>
-      <form class="tarjeta ficha doble">
+      <form class="tarjeta ficha doble" data-tabla="solicitudes_taller">
         <fieldset disabled>
-          <label class="entera">Institución u organización <input name="institucion"></label>
-          <label>Municipio <select><option>Fusagasugá</option><option>Silvania</option><option>Pasca</option><option>Arbeláez</option><option>Granada</option><option>San Bernardo</option><option>Tibacuy</option><option>Pandi</option><option>Venecia</option><option>Cabrera</option></select></label>
-          <label>Taller de interés <select id="taller-interes"><option>Cerámica: barro, agua y memoria</option><option>Fotobordado: memoria y afecto</option><option>Narrativa fotográfica</option></select></label>
-          <label>Público <select><option>Docentes</option><option>Estudiantes</option><option>Comunidad</option></select></label>
-          <label>N.º de participantes <input type="number"></label>
-          <label>Fecha tentativa <input type="date"></label>
-          <label>Correo o WhatsApp <input></label>
-          <label class="casilla"><input type="checkbox"> Autorizo el tratamiento de mis datos según la Ley 1581 de 2012.</label>
-          <button type="button" class="btn">Enviar solicitud</button>
+          <label class="entera">Institución u organización <input name="institucion" maxlength="160" required></label>
+          <label>Municipio <select name="municipio"><option>Fusagasugá</option><option>Silvania</option><option>Pasca</option><option>Arbeláez</option><option>Granada</option><option>San Bernardo</option><option>Tibacuy</option><option>Pandi</option><option>Venecia</option><option>Cabrera</option></select></label>
+          <label>Taller de interés <select id="taller-interes" name="taller"><option>Cerámica: barro, agua y memoria</option><option>Fotobordado: memoria y afecto</option><option>Narrativa fotográfica</option></select></label>
+          <label>Público <select name="publico"><option>Docentes</option><option>Estudiantes</option><option>Comunidad</option></select></label>
+          <label>N.º de participantes <input type="number" name="participantes" min="1" max="2000"></label>
+          <label>Fecha tentativa <input type="date" name="fecha"></label>
+          <label>Correo o WhatsApp <input name="contacto" minlength="7" maxlength="160" required></label>
+          <label class="casilla"><input type="checkbox" required> Autorizo el tratamiento de mis datos según la Ley 1581 de 2012.</label>
+          <button type="submit" class="btn">Enviar solicitud</button>
         </fieldset>
-        <p class="nota">El envío de solicitudes se activará pronto.</p>
+        <p class="nota" role="status">El envío de solicitudes se activará pronto.</p>
       </form>
     </div>
   </section>
@@ -195,16 +195,16 @@
         <p><a class="btn" href="cuenta.html">Crear mi cuenta</a></p>
         <img class="foto" src="assets/galeria/62_Encuentro_DSC05290.jpg" alt="Participantes del encuentro Barro, Hilo y Luz" data-llena loading="lazy">
       </div>
-      <form class="tarjeta ficha">
+      <form class="tarjeta ficha" data-tabla="inscripciones">
         <fieldset disabled>
-          <label>Nombre completo <input></label>
-          <label>Correo electrónico <input type="email"></label>
-          <label>Soy <select><option>Docente</option><option>Artista visual</option><option>Estudiante</option></select></label>
-          <label>Institución o colectivo <input></label>
-          <label class="casilla"><input type="checkbox"> Autorizo el tratamiento de mis datos personales según la Ley 1581 de 2012.</label>
-          <button type="button" class="btn">Enviar inscripción</button>
+          <label>Nombre completo <input name="nombre" autocomplete="name" maxlength="120" required></label>
+          <label>Correo electrónico <input type="email" name="correo" autocomplete="email" maxlength="160" required></label>
+          <label>Soy <select name="perfil"><option>Docente</option><option>Artista visual</option><option>Estudiante</option></select></label>
+          <label>Institución o colectivo <input name="colectivo" maxlength="160"></label>
+          <label class="casilla"><input type="checkbox" required> Soy mayor de edad y autorizo el tratamiento de mis datos personales según la Ley 1581 de 2012.</label>
+          <button type="submit" class="btn">Enviar inscripción</button>
         </fieldset>
-        <p class="nota">Las inscripciones se activarán pronto.</p>
+        <p class="nota" role="status">Las inscripciones se activarán pronto.</p>
       </form>
     </div>
   </section>
@@ -460,5 +460,6 @@
 </footer>
 
 <script src="js/portada.js"></script>
+<script type="module" src="js/formularios.js"></script>
 </body>
 </html>
