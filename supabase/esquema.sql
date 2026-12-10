@@ -103,7 +103,7 @@ create policy "borrar de mi carpeta" on storage.objects for delete to authentica
   using (bucket_id in ('portafolio','investigaciones')
          and (storage.foldername(name))[1] = (select auth.uid())::text);
 
--- Formularios de la portada: cualquiera puede enviar, nadie puede leer desde la web.
+-- Solicitudes de taller: cualquiera puede enviar, nadie puede leer desde la web.
 -- Las respuestas se revisan en Table Editor.
 create table public.solicitudes_taller (
   id uuid primary key default gen_random_uuid(),
@@ -117,26 +117,13 @@ create table public.solicitudes_taller (
   creado timestamptz not null default now()
 );
 
-create table public.inscripciones (
-  id uuid primary key default gen_random_uuid(),
-  nombre text not null check (char_length(nombre) between 1 and 120),
-  correo text not null check (char_length(correo) <= 160 and correo like '%_@_%'),
-  perfil text not null check (char_length(perfil) <= 40),
-  colectivo text check (char_length(colectivo) <= 160),
-  creado timestamptz not null default now()
-);
-
 alter table public.solicitudes_taller enable row level security;
-alter table public.inscripciones enable row level security;
 
-revoke all on public.solicitudes_taller, public.inscripciones from anon, authenticated;
+revoke all on public.solicitudes_taller from anon, authenticated;
 grant insert (institucion, municipio, taller, publico, participantes, fecha, contacto)
   on public.solicitudes_taller to anon, authenticated;
-grant insert (nombre, correo, perfil, colectivo)
-  on public.inscripciones to anon, authenticated;
 
 create policy "enviar solicitud" on public.solicitudes_taller for insert to anon, authenticated with check (true);
-create policy "enviar inscripción" on public.inscripciones for insert to anon, authenticated with check (true);
 
 -- Permisos de las cuentas (los proyectos nuevos de Supabase no los dan solos).
 -- Las reglas de arriba siguen decidiendo qué filas ve o cambia cada persona.
