@@ -64,6 +64,8 @@ async function cargarPanel(usuario) {
 
 if (db) {
   ver(recuperando ? '#clave' : '#entrada');
+  // Los botones de la portada llegan directo a crear cuenta o a ingresar
+  if (['#f-registro', '#f-ingreso'].includes(location.hash)) $(location.hash).scrollIntoView();
 
   db.auth.onAuthStateChange((evento, sesion) => {
     if (evento === 'PASSWORD_RECOVERY') { recuperando = true; ver('#clave'); return; }

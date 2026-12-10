@@ -4,6 +4,7 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 9 de diciembre de 2026
 
+- «Teje con nosotros»: botones «Crear mi cuenta» e «Iniciar sesión».
 - Se quitó el formulario de «Teje con nosotros»: para unirse queda un solo camino, «Crear mi cuenta».
 - Formularios de solicitud de taller e inscripción listos para guardar en Supabase; proyecto de Supabase creado y conectado en `web/js/config.js`.
 - Sombra suave en el logo de la barra y en los logos en movimiento (PME y Alcaldía sin efectos).

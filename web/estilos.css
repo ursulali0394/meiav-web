@@ -340,3 +340,4 @@ header{position:relative;z-index:2;background:#FFF6E3;border-bottom:1px solid #F
 #unete .bloque>div h2{margin-bottom:28px}
 #unete .bloque>div h2+p{font-size:1.15rem;line-height:1.9;margin-bottom:36px}
 #unete .bloque>div p:has(>.btn){align-self:center;margin-bottom:0}
+#unete .botones{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
