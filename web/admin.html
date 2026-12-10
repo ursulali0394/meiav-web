@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Administración · MEIAV</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="MEIAV: red de docentes, artistas e investigadores de las artes visuales de Fusagasugá y la provincia del Sumapaz. Quiénes somos, fichas didácticas y blog de noticias y eventos.">
+<link rel="icon" href="assets/meiav_simbolo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700;800&family=Merriweather:wght@700&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+  <div class="caja">
+    <a class="marca" href="index.html"><img src="assets/meiav_simbolo.svg" alt=""><span>MEIAV<small>Panel de administración</small></span></a>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="caja">
+      <p class="sobre">Uso interno</p>
+      <h2>Administración</h2>
+      <p id="aviso" class="aviso-estado" role="status" hidden></p>
+
+      <div id="entrada" hidden>
+        <form id="f-ingreso" class="tarjeta">
+          <h3>Ingresar</h3>
+          <label>Correo <input type="email" name="correo" autocomplete="email" required></label>
+          <label>Contraseña <input type="password" name="clave" autocomplete="current-password" required></label>
+          <button type="submit" class="btn">Ingresar</button>
+          <p class="nota">¿Sin cuenta o sin contraseña? Entra por <a href="cuenta.html">Mi cuenta</a>.</p>
+        </form>
+      </div>
+
+      <p id="sesion" hidden><button type="button" id="salir" class="enlace">Cerrar sesión</button></p>
+
+      <div id="panel" hidden>
+        <p><button type="button" id="actualizar" class="enlace">Actualizar datos</button></p>
+        <div id="resumen" class="rejilla"></div>
+        <div id="cuentas"></div>
+        <div id="solicitudes"></div>
+        <div id="inscripciones"></div>
+        <div id="obras"></div>
+        <div id="investigaciones"></div>
+        <div id="visitas"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

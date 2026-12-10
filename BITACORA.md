@@ -2,6 +2,11 @@
 
 Anotar aquí cada cambio, con la fecha más reciente arriba.
 
+## 10 de diciembre de 2026
+
+- Panel de administrador en `admin.html` (con correo y contraseña): registrados, aprobación de cuentas, solicitudes, obras, investigaciones y visitas. Se activa con `supabase/admin.sql`.
+- Contador de visitas propio (solo página y fecha).
+
 ## 9 de diciembre de 2026
 
 - «Teje con nosotros»: botones «Crear mi cuenta» e «Iniciar sesión».

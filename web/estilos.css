@@ -341,3 +341,9 @@ header{position:relative;z-index:2;background:#FFF6E3;border-bottom:1px solid #F
 #unete .bloque>div h2+p{font-size:1.15rem;line-height:1.9;margin-bottom:36px}
 #unete .bloque>div p:has(>.btn){align-self:center;margin-bottom:0}
 #unete .botones{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+
+/* Panel de administración */
+.desplaza{overflow-x:auto;margin-bottom:12px}
+.desplaza table{font-size:.85rem}
+.desplaza th{text-align:left;padding:10px 14px;border-bottom:3px solid var(--cobalto);white-space:nowrap}
+.desplaza td,.desplaza td:first-child{width:auto;min-width:110px;max-width:280px;overflow-wrap:anywhere;font-weight:500;color:var(--tinta)}

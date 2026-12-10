@@ -17,3 +17,12 @@ El plan gratuito pausa el proyecto tras una semana sin actividad; se reactiva de
 
 ## Aprobar una cuenta
 Table Editor > perfiles > cambiar `aprobado` a `true`.
+
+## Panel de administrador
+Enlace: https://meiav-web.vercel.app/admin.html (no aparece en el menú; pide correo y contraseña).
+Activarlo una sola vez:
+1. Crear la cuenta del administrador en `cuenta.html` y confirmar el correo.
+2. SQL Editor: pegar todo `admin.sql`, revisar el correo de la última instrucción y pulsar Run.
+
+Muestra personas registradas (y permite aprobarlas), solicitudes de talleres, obras, investigaciones y visitas.
+Las visitas se cuentan desde que se activa; solo guardan página y fecha.
