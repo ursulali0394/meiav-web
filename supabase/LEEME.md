@@ -26,3 +26,14 @@ Activarlo una sola vez:
 
 Muestra personas registradas (y permite aprobarlas), solicitudes de talleres, obras, investigaciones y visitas.
 Las visitas se cuentan desde que se activa; solo guardan página y fecha.
+
+## Editar el contenido (blog, agenda y convocatorias)
+En el panel de administrador, sección «Contenido de la página». Lo que se guarda sale en la página al instante,
+sin tocar el código. Lo nuevo aparece encima de lo que ya estaba escrito en `index.html`.
+Los eventos de la agenda y las convocatorias cuya fecha ya pasó se ocultan solos.
+Activarlo una sola vez (después de `admin.sql`): SQL Editor, pegar todo `contenido.sql` y pulsar Run.
+
+## Que la base de datos no se pause
+El plan gratuito pausa el proyecto tras 7 días sin actividad. En GitHub, `.github/workflows/mantener-supabase.yml`
+hace una consulta cada 3 días. Para revisarlo: pestaña Actions del repositorio > «Mantener Supabase activo»
+(el botón «Run workflow» lo corre a mano). Si sale en rojo, revisar que `contenido.sql` esté corrido.

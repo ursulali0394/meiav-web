@@ -1,5 +1,6 @@
 // Panel de administrador. La seguridad está en la base de datos (supabase/admin.sql), no aquí.
 import { $, el, aviso, conectar, urlArchivo, enlaceSeguro } from './comun.js';
+import { iniciarEditor } from './editor.js';
 
 const db = await conectar();
 
@@ -144,7 +145,7 @@ async function entrar(sesion) {
   if (!data) return aviso('Esta cuenta no tiene acceso de administrador.', true);
   aviso('');
   $('#panel').hidden = false;
-  await cargar();
+  await Promise.all([cargar(), iniciarEditor(db)]);
 }
 
 if (db) {

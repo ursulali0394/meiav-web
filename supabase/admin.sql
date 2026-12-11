@@ -85,5 +85,5 @@ end $$;
 -- Dar acceso de administrador. La cuenta ya debe existir (crearla en cuenta.html y confirmar el correo).
 -- Cambiar el correo si el administrador es otro; repetir la instrucción para cada persona.
 insert into public.administradores (id)
-select id from auth.users where email = 'meiavfusagauga@gmail.com' and email_confirmed_at is not null
+select id from auth.users where email = 'meiavfusagasuga@gmail.com' and email_confirmed_at is not null
 on conflict do nothing;

@@ -2,6 +2,13 @@
 
 Anotar aquí cada cambio, con la fecha más reciente arriba.
 
+## 11 de diciembre de 2026
+
+- Editor de contenido en el panel de administrador: entradas del blog, eventos de la agenda y convocatorias, con imagen y enlace opcionales, publicar u ocultar. Se activa con `supabase/contenido.sql`.
+- La portada muestra ese contenido encima de lo que ya estaba; agenda y convocatorias vencidas se ocultan solas.
+- Tarea en GitHub Actions que consulta Supabase cada 3 días para que no se pause.
+- Corregido el correo del administrador en `admin.sql` (meiavfusagasuga@gmail.com).
+
 ## 10 de diciembre de 2026
 
 - Panel de administrador en `admin.html` (con correo y contraseña): registrados, aprobación de cuentas, solicitudes, obras, investigaciones y visitas. Se activa con `supabase/admin.sql`.

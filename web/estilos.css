@@ -129,7 +129,7 @@ form.tarjeta{display:grid;gap:14px;max-width:640px;margin-bottom:24px;align-cont
 form.tarjeta:hover{transform:none;box-shadow:none}
 .formularios{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
 label{display:grid;gap:6px;font-weight:700;font-size:.92rem}
-input,textarea{font:inherit;font-weight:500;width:100%;padding:11px 13px;border:2px solid #C9CCE8;border-radius:10px;background:var(--blanco);color:var(--tinta)}
+input,textarea,select{font:inherit;font-weight:500;width:100%;padding:11px 13px;border:2px solid #C9CCE8;border-radius:10px;background:var(--blanco);color:var(--tinta)}
 .casilla{display:flex;gap:10px;align-items:flex-start;font-weight:500}
 .casilla input{width:auto;margin-top:6px}
 button.btn{border:0;font:700 1rem Montserrat,system-ui,sans-serif;cursor:pointer;justify-self:start}
