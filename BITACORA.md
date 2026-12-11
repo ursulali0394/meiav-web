@@ -4,6 +4,8 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 11 de diciembre de 2026
 
+- Se corrieron `admin.sql` y `contenido.sql` en Supabase (en ese orden). Cuenta administradora: meiavfusagasuga@gmail.com, creada desde Authentication > Users con confirmación automática. Comprobado: `publicaciones` vacía, una fila en `administradores` y bucket `contenido` creado.
+- La tarea «Mantener Supabase activo» de GitHub Actions ya sale en verde (antes fallaba con 404 por falta de la tabla).
 - Web migrada a la cuenta de Vercel de la Mesa (meiavfusagasuga@gmail.com). Dirección nueva: https://meiav.org (comprada en Vercel); mientras se activa también responde https://meiav-web-lemon.vercel.app.
 - El repositorio pasó a ser público para que Vercel (plan Hobby) publique también los cambios de Alex.
 - Actualizadas las direcciones en `README.md` y `supabase/LEEME.md`. En Supabase hay que poner `https://meiav.org` como Site URL y `https://meiav.org/cuenta.html` en Redirect URLs.
