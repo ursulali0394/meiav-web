@@ -3,8 +3,8 @@
 1. Crear un proyecto en https://supabase.com (plan gratuito).
 2. SQL Editor: pegar todo `esquema.sql` y pulsar Run.
 3. Authentication > URL Configuration:
-   - Site URL: `https://meiav-web.vercel.app`
-   - Redirect URLs: `https://meiav-web.vercel.app/cuenta.html`
+   - Site URL: `https://meiav.org`
+   - Redirect URLs: `https://meiav.org/cuenta.html`
 4. Correos: el envío incluido en Supabase es solo para pruebas. Para que cualquiera pueda registrarse,
    configurar un SMTP propio en Authentication > Emails.
 5. Project Settings > API: copiar la URL y la clave pública (anon o publishable) en `web/js/config.js`.
@@ -19,7 +19,7 @@ El plan gratuito pausa el proyecto tras una semana sin actividad; se reactiva de
 Table Editor > perfiles > cambiar `aprobado` a `true`.
 
 ## Panel de administrador
-Enlace: https://meiav-web.vercel.app/admin.html (no aparece en el menú; pide correo y contraseña).
+Enlace: https://meiav.org/admin.html (no aparece en el menú; pide correo y contraseña).
 Activarlo una sola vez:
 1. Crear la cuenta del administrador en `cuenta.html` y confirmar el correo.
 2. SQL Editor: pegar todo `admin.sql`, revisar el correo de la última instrucción y pulsar Run.

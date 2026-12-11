@@ -4,6 +4,9 @@ Anotar aquí cada cambio, con la fecha más reciente arriba.
 
 ## 11 de diciembre de 2026
 
+- Web migrada a la cuenta de Vercel de la Mesa (meiavfusagasuga@gmail.com). Dirección nueva: https://meiav.org (comprada en Vercel); mientras se activa también responde https://meiav-web-lemon.vercel.app.
+- El repositorio pasó a ser público para que Vercel (plan Hobby) publique también los cambios de Alex.
+- Actualizadas las direcciones en `README.md` y `supabase/LEEME.md`. En Supabase hay que poner `https://meiav.org` como Site URL y `https://meiav.org/cuenta.html` en Redirect URLs.
 - Editor de contenido en el panel de administrador: entradas del blog, eventos de la agenda y convocatorias, con imagen y enlace opcionales, publicar u ocultar. Se activa con `supabase/contenido.sql`.
 - La portada muestra ese contenido encima de lo que ya estaba; agenda y convocatorias vencidas se ocultan solas.
 - Tarea en GitHub Actions que consulta Supabase cada 3 días para que no se pause.
