@@ -2,6 +2,10 @@
 
 Anotar aquí cada cambio, con la fecha más reciente arriba.
 
+## 11 de diciembre de 2026 (administradores)
+
+- Sección «Administradores» en el panel: dar o quitar acceso por correo, sin entrar a Supabase. Se activa con `supabase/administradores.sql`.
+
 ## 11 de diciembre de 2026
 
 - Se corrieron `admin.sql` y `contenido.sql` en Supabase (en ese orden). Cuenta administradora: meiavfusagasuga@gmail.com, creada desde Authentication > Users con confirmación automática. Comprobado: `publicaciones` vacía, una fila en `administradores` y bucket `contenido` creado.

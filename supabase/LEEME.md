@@ -37,3 +37,8 @@ Activarlo una sola vez (después de `admin.sql`): SQL Editor, pegar todo `conten
 El plan gratuito pausa el proyecto tras 7 días sin actividad. En GitHub, `.github/workflows/mantener-supabase.yml`
 hace una consulta cada 3 días. Para revisarlo: pestaña Actions del repositorio > «Mantener Supabase activo»
 (el botón «Run workflow» lo corre a mano). Si sale en rojo, revisar que `contenido.sql` esté corrido.
+
+## Agregar o quitar administradores
+En el panel, sección «Administradores»: escribir el correo y pulsar «Dar acceso». La persona primero crea su
+cuenta en `cuenta.html` y confirma el correo. Nadie puede quitarse a sí mismo.
+Activarlo una sola vez (después de `admin.sql`): SQL Editor, pegar todo `administradores.sql` y pulsar Run.
