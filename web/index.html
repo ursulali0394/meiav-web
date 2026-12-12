@@ -36,13 +36,13 @@
 <main>
   <div class="caja portada" id="inicio">
     <div>
-      <p class="sobre">Mesa cultural · Fusagasugá, Cundinamarca</p>
-      <h1 class="lema"><span class="l1">Enseñamos </span><span class="l2">con las manos </span><span class="l3">Investigamos </span><span class="l4">desde el Aula</span></h1>
-      <p>Somos docentes, artistas e investigadores de las artes visuales. Llevamos talleres de cerámica, fotobordado y fotografía a colegios, docentes y comunidades del Sumapaz, para que lo que se aprende hoy se enseñe mañana.</p>
+      <p class="sobre" data-bloque="portada.sobre">Mesa cultural · Fusagasugá, Cundinamarca</p>
+      <h1 class="lema"><span class="l1" data-bloque="portada.lema1">Enseñamos </span><span class="l2" data-bloque="portada.lema2">con las manos </span><span class="l3" data-bloque="portada.lema3">Investigamos </span><span class="l4" data-bloque="portada.lema4">desde el Aula</span></h1>
+      <p data-bloque="portada.texto">Somos docentes, artistas e investigadores de las artes visuales. Llevamos talleres de cerámica, fotobordado y fotografía a colegios, docentes y comunidades del Sumapaz, para que lo que se aprende hoy se enseñe mañana.</p>
       <a class="btn" href="#solicitar">Solicita un taller</a>
       <a class="btn linea" href="#unete">Únete a la Mesa</a>
     </div>
-    <video class="video" controls playsinline preload="none" poster="assets/video_resumen.jpg" src="assets/video_resumen.mp4" aria-label="Video resumen del encuentro Barro, Hilo y Luz"></video>
+    <video class="video" data-bloque="portada.video portada.poster" controls playsinline preload="none" poster="assets/video_resumen.jpg" src="assets/video_resumen.mp4" aria-label="Video resumen del encuentro Barro, Hilo y Luz"></video>
   </div>
 
   <ul class="datos">
@@ -53,17 +53,17 @@
 
   <section id="tarjetas" class="suave">
     <div class="caja">
-      <p class="sobre">Fichas didácticas · En construcción</p>
-      <h2>Saberes de aula, de docente a docente</h2>
-      <p class="entrada">¿Qué voy a dictar hoy? Descarga fichas de artes visuales con la planeación de la clase y su metodología, probadas por quienes las enseñan, y adáptalas citando a su autor.</p>
+      <p class="sobre" data-bloque="tarjetas.sobre">Fichas didácticas · En construcción</p>
+      <h2 data-bloque="tarjetas.titulo">Saberes de aula, de docente a docente</h2>
+      <p class="entrada" data-bloque="tarjetas.entrada">¿Qué voy a dictar hoy? Descarga fichas de artes visuales con la planeación de la clase y su metodología, probadas por quienes las enseñan, y adáptalas citando a su autor.</p>
       <div class="filtros" data-filtros="tarjetas" role="group" aria-label="Filtrar"><button type="button" class="filtro" data-valor="" aria-pressed="true">Todas</button><button type="button" class="filtro" data-valor="barro" aria-pressed="false">Barro</button><button type="button" class="filtro" data-valor="hilo" aria-pressed="false">Hilo</button><button type="button" class="filtro" data-valor="luz" aria-pressed="false">Luz</button><button type="button" class="filtro" data-valor="dibujo" aria-pressed="false">Dibujo y pintura</button></div>
       <div class="rejilla" data-lista="tarjetas">
         <article class="tarjeta hilo" data-tipo="hilo"><p class="sobre">Hilo · 2 sesiones</p><h3>La foto que me cuenta: fotobordado y memoria familiar</h3><p>Grados 6.º a 11.º · Artes y Ciencias Sociales</p><p><span class="mas pronto" aria-disabled="true">Descargar ficha <small>pronto</small></span></p></article>
         <article class="tarjeta barro" data-tipo="barro"><p class="sobre">Barro · 3 sesiones</p><h3>Vasijas de rollo: el barro y los muiscas del Sumapaz</h3><p>Grados 3.º a 9.º · Artes y Ciencias Sociales</p><p><span class="mas pronto" aria-disabled="true">Descargar ficha <small>pronto</small></span></p></article>
         <article class="tarjeta luz" data-tipo="luz"><p class="sobre">Luz · 2 sesiones</p><h3>Narrar el barrio con el celular</h3><p>Grados 8.º a 11.º y comunidad</p><p><span class="mas pronto" aria-disabled="true">Descargar ficha <small>pronto</small></span></p></article>
-        <article class="tarjeta dibujo" data-tipo="dibujo"><p class="sobre">Dibujo y pintura · Por definir</p><h3>Tu ficha puede estar aquí</h3><p>Escribe tu actividad y compártela</p><p><span class="mas pronto" aria-disabled="true">Descargar ficha <small>pronto</small></span></p></article>
+        <article class="tarjeta dibujo" data-tipo="dibujo" data-fijo><p class="sobre">Dibujo y pintura · Por definir</p><h3>Tu ficha puede estar aquí</h3><p>Escribe tu actividad y compártela</p><p><span class="mas pronto" aria-disabled="true">Descargar ficha <small>pronto</small></span></p></article>
       </div>
-      <p class="nota aviso">Fichas de ejemplo: los títulos y contenidos finales los escriben sus autores.</p>
+      <p class="nota aviso" data-bloque="tarjetas.nota">Fichas de ejemplo: los títulos y contenidos finales los escriben sus autores.</p>
       <p><a class="btn" href="cuenta.html">Aportar una ficha</a></p>
       <div class="rejilla reglas">
         <article class="tarjeta">
@@ -88,8 +88,8 @@
   <section id="talleres">
     <div class="caja">
       <p class="sobre">Oferta de talleres</p>
-      <h2>Talleres de artes visuales para el aula y la comunidad</h2>
-      <p class="entrada">Laboratorios probados con docentes del municipio, con materiales replicables y ficha didáctica para seguir trabajando en clase.</p>
+      <h2 data-bloque="talleres.titulo">Talleres de artes visuales para el aula y la comunidad</h2>
+      <p class="entrada" data-bloque="talleres.entrada">Laboratorios probados con docentes del municipio, con materiales replicables y ficha didáctica para seguir trabajando en clase.</p>
       <div class="filtros" data-filtros="talleres" role="group" aria-label="Filtrar"><button type="button" class="filtro" data-valor="" aria-pressed="true">Todos</button><button type="button" class="filtro" data-valor="docentes" aria-pressed="false">Docentes</button><button type="button" class="filtro" data-valor="estudiantes" aria-pressed="false">Estudiantes</button><button type="button" class="filtro" data-valor="comunidad" aria-pressed="false">Comunidad</button></div>
       <div class="rejilla" data-lista="talleres">
         <article class="tarjeta barro" data-tipo="docentes estudiantes">
@@ -110,13 +110,13 @@
           <ul><li>Charla-taller de 2 horas</li><li>Estudiantes y comunidad</li><li>Hasta 40 personas</li></ul>
           <p><a class="mas" href="#solicitar" data-taller="Narrativa fotográfica">Solicitar este taller</a></p>
         </article>
-        <article class="tarjeta" data-tipo="docentes estudiantes comunidad">
+        <article class="tarjeta" data-tipo="docentes estudiantes comunidad" data-fijo>
           <img class="foto portadilla" src="assets/taller_nuevo.svg" alt="">
           <p class="sobre">Tu propuesta</p><h3>Nuevo taller de la red</h3><p>Talleristas inscritos en el directorio.</p>
           <p><a class="mas" href="cuenta.html">Proponer un taller</a></p>
         </article>
       </div>
-      <p class="nota aviso">Duración, cupos y condiciones por confirmar.</p>
+      <p class="nota aviso" data-bloque="talleres.nota">Duración, cupos y condiciones por confirmar.</p>
     </div>
   </section>
 
@@ -149,7 +149,7 @@
   <section id="reciente">
     <div class="caja">
       <p class="sobre">Lo más reciente</p>
-      <h2>Jornada Barro, Hilo y Luz · 4 de diciembre</h2>
+      <h2 data-bloque="reciente.titulo">Jornada Barro, Hilo y Luz · 4 de diciembre</h2>
       <div class="rejilla">
         <article class="tarjeta"><img class="foto portadilla" src="assets/galeria/10_Foro_DSC05296.jpg" alt="" loading="lazy"><h3>Foro «Educación pública y nuevos retos»</h3><p>Docentes, universidades y sector cultural conversamos sobre el lugar de las artes en la escuela pública.</p><p><a class="mas" href="#foro">Ver el foro</a> <span class="mas pronto" aria-disabled="true">Leer la relatoría <small>pronto</small></span></p></article>
         <article class="tarjeta"><img class="foto portadilla" src="assets/galeria/07_Fotobordado_DSC0659.jpg" alt="" loading="lazy"><h3>Laboratorio de Fotobordado</h3><p>Intervenimos con hilo fotografías con valor sentimental: memoria y afecto para llevar al aula.</p><p><a class="mas" href="#tarjetas">Ver fichas didácticas</a></p></article>
@@ -162,11 +162,11 @@
   <section id="mesa" class="suave">
     <div class="caja">
       <p class="sobre">Quiénes somos</p>
-      <h2>Las manos detrás de la Mesa</h2>
-      <p>Somos una red de unas 24 personas: docentes, artistas, investigadores y formadores en artes visuales de Fusagasugá (Cundinamarca). La mayoría lleva más de diez años enseñando arte, y hoy nos estamos profesionalizando juntos en la Licenciatura en Artes Visuales de la Universidad Pedagógica Nacional.</p>
-      <p>La Mesa es de creación reciente. Con el proyecto «Barro, Hilo y Luz» ganamos el Portafolio Municipal de Estímulos PME 2026 II de la Alcaldía de Fusagasugá (Secretaría de Cultura), en la categoría Fortalecimiento de Espacios de Participación, Redes y Mesas Culturales.</p>
+      <h2 data-bloque="mesa.titulo">Las manos detrás de la Mesa</h2>
+      <p data-bloque="mesa.texto1">Somos una red de unas 24 personas: docentes, artistas, investigadores y formadores en artes visuales de Fusagasugá (Cundinamarca). La mayoría lleva más de diez años enseñando arte, y hoy nos estamos profesionalizando juntos en la Licenciatura en Artes Visuales de la Universidad Pedagógica Nacional.</p>
+      <p data-bloque="mesa.texto2">La Mesa es de creación reciente. Con el proyecto «Barro, Hilo y Luz» ganamos el Portafolio Municipal de Estímulos PME 2026 II de la Alcaldía de Fusagasugá (Secretaría de Cultura), en la categoría Fortalecimiento de Espacios de Participación, Redes y Mesas Culturales.</p>
       <h3 style="margin-top:28px">Qué buscamos</h3>
-      <blockquote>Que lo que aprendemos en la universidad vuelva al territorio. Que el arte salga del aula y llegue a cada casa. Y que cada persona que pasó por estos laboratorios se lleve algo para replicar: en su colegio, en su familia, en su comunidad.</blockquote>
+      <blockquote data-bloque="mesa.busca">Que lo que aprendemos en la universidad vuelva al territorio. Que el arte salga del aula y llegue a cada casa. Y que cada persona que pasó por estos laboratorios se lleve algo para replicar: en su colegio, en su familia, en su comunidad.</blockquote>
       <div class="rejilla equipo-rejilla">
         <article class="tarjeta"><img class="retrato equipo" src="assets/equipo/mauricio.jpg" alt="Retrato de Mauricio Donoso" loading="lazy"><h3>Mauricio Donoso</h3><p>Representante y coordinador. Charla «Narrativa fotográfica». FotoCultura.</p>
           <details><summary>Ver perfil</summary><p>Fotógrafo e investigador visual con más de veinte años de trayectoria. Desde 2015 dirige FotoCultura, el Encuentro Internacional de Fotografía y Audiovisual del Sumapaz, y fue instructor de la Escuela de Artes Visuales del municipio durante diez periodos.</p></details></article>
@@ -191,10 +191,10 @@
       <div>
         <p class="sobre">Nuevos miembros</p>
         <h2>Teje con nosotros</h2>
-        <p>Si eres docente, artista visual o estudiante de Licenciatura o Profesionalización en Artes Visuales, súmate a la Mesa: crea tu perfil, ofrece tus talleres y comparte al menos una ficha didáctica.</p>
+        <p data-bloque="unete.texto">Si eres docente, artista visual o estudiante de Licenciatura o Profesionalización en Artes Visuales, súmate a la Mesa: crea tu perfil, ofrece tus talleres y comparte al menos una ficha didáctica.</p>
         <p class="botones"><a class="btn" href="cuenta.html#f-registro">Crear mi cuenta</a> <a class="btn claro" href="cuenta.html#f-ingreso">Iniciar sesión</a></p>
       </div>
-      <img class="foto" src="assets/galeria/62_Encuentro_DSC05290.jpg" alt="Participantes del encuentro Barro, Hilo y Luz" data-llena loading="lazy">
+      <img class="foto" src="assets/galeria/62_Encuentro_DSC05290.jpg" alt="Participantes del encuentro Barro, Hilo y Luz" data-bloque="unete.foto" data-llena loading="lazy">
     </div>
   </section>
 

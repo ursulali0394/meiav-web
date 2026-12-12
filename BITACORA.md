@@ -2,6 +2,13 @@
 
 Anotar aquí cada cambio, con la fecha más reciente arriba.
 
+## 11 de diciembre de 2026 (editor ampliado)
+
+- Blog: cada entrada puede llevar un video de YouTube o Instagram (se pega el enlace y se ve incrustado; no se sube video a Supabase) y una galería de hasta 20 fotos.
+- El equipo de la Mesa, las fichas didácticas y los talleres pasan a ser tarjetas editables desde el panel. Botón «Copiar las tarjetas actuales» para traer lo que hoy está en la página antes de editar. El formulario «Solicitar un taller» toma la lista de talleres del panel.
+- Nueva sección del panel «Textos y fotos fijos»: títulos y textos de portada, fichas, talleres, Quiénes somos y Teje con nosotros, el video de la portada (YouTube o Instagram) y algunas fotos. Lo que no se cambia queda como está en `index.html`, y si Supabase no responde la página se ve como siempre.
+- Pendiente: correr `supabase/contenido_extra.sql` en Supabase (lo hace Ursula). Hasta entonces la página sigue igual y el panel avisa si falta.
+
 ## 11 de diciembre de 2026 (administradores)
 
 - Sección «Administradores» en el panel: dar o quitar acceso por correo, sin entrar a Supabase. Se activa con `supabase/administradores.sql`.

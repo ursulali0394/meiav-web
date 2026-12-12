@@ -42,3 +42,15 @@ hace una consulta cada 3 días. Para revisarlo: pestaña Actions del repositorio
 En el panel, sección «Administradores»: escribir el correo y pulsar «Dar acceso». La persona primero crea su
 cuenta en `cuenta.html` y confirma el correo. Nadie puede quitarse a sí mismo.
 Activarlo una sola vez (después de `admin.sql`): SQL Editor, pegar todo `administradores.sql` y pulsar Run.
+
+## Videos, galerías, equipo, fichas, talleres y textos fijos
+Activarlo una sola vez (después de `contenido.sql`): SQL Editor, pegar todo `contenido_extra.sql` y pulsar Run.
+La última consulta debe mostrar `video`, `galeria`, `orden`, `grupo` y `tabla bloques`.
+- **Videos:** en una entrada del blog se pega el enlace de YouTube (youtube.com, youtu.be, shorts) o de Instagram
+  (publicación o reel). No se sube el video: se ve desde allá.
+- **Galería:** hasta 20 fotos por entrada del blog, cada una hasta 5 MB (bucket `contenido`).
+- **Equipo, fichas y talleres:** en «Contenido de la página» elegir la sección. La primera vez pulsar
+  «Copiar las tarjetas actuales» para traer lo que ya está; si se publica una tarjeta sin copiar, las de antes dejan de verse.
+  Si se ocultan todas, vuelven a verse las que trae el código.
+- **Textos y fotos fijos:** sección «Textos y fotos fijos» del panel (tabla `bloques`, clave → valor).
+  Para agregar otro texto editable: ponerle `data-bloque="clave"` en `web/index.html` y sumarlo en `web/js/bloques-lista.js`.

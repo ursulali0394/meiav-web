@@ -387,3 +387,14 @@ img,video{max-width:100%}
   .marca small{display:none}
 }
 @media (max-width:600px){.portada::before{top:-14px;opacity:.85}}
+
+/* Videos de YouTube o Instagram y galerías del contenido editable */
+.incrustado{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--suave);margin-top:20px}
+.incrustado.vertical{aspect-ratio:auto;height:min(640px,80vh);max-width:400px}
+.incrustado.youtube.vertical{aspect-ratio:9/16;height:auto;max-width:360px}
+.incrustado iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.portada > .incrustado{margin-top:0}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),1fr));gap:10px;margin-top:20px}
+.galeria img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}
+.rejilla-mini{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.casillas{display:flex;flex-wrap:wrap;gap:6px 18px}
